@@ -1,0 +1,9 @@
+
+@echo off
+echo Starting Opal License Production...
+echo Starting Discord Bot...
+start "Opal License Bot" cmd /k "node scripts/start-bot.js"
+timeout /t 2 /nobreak >nul
+echo Starting Web Server...
+start "Opal License Web" cmd /k "npx next start -p 9002"
+echo Done! Both servers are starting in separate windows.
