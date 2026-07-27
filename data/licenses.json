@@ -1,0 +1,25 @@
+[
+  {
+    "id": "0e40777f-31e8-43fe-a73d-b0911a3e22cc",
+    "key": "LF-B8E07DC6-AC14-46FB-8ED1-C5679B2056DA",
+    "productId": "6b105913-8c4d-42fd-a77a-aced7894b223",
+    "platform": "custom",
+    "platformUserId": "",
+    "discordId": "707482310743687168",
+    "discordUsername": "oliveroffc",
+    "email": "yuvrajnathawat03@gmail.com",
+    "subUserDiscordIds": [],
+    "expiresAt": null,
+    "maxIps": 1,
+    "maxHwids": -1,
+    "status": "active",
+    "allowedIps": [
+      "127.0.0.1"
+    ],
+    "allowedHwids": [],
+    "createdAt": "2026-07-03T06:02:59.164Z",
+    "updatedAt": "2026-07-03T06:02:59.164Z",
+    "validations": 2,
+    "source": "zeus"
+  }
+]
